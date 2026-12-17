@@ -1,0 +1,64 @@
+/* Device compositions use the uploaded screenshots directly. */
+.project-poster{position:relative;isolation:isolate;display:block;overflow:hidden;width:100%;aspect-ratio:16/9;background:#242625;text-align:left;container-type:inline-size;border-radius:9px}
+.poster-endeavour{--p-accent:#e4e5de;--p-muted:#c0c3b9;background:linear-gradient(135deg,#353936 0%,#171917 58%,#080909 100%)}
+.poster-fitness-hub{--p-accent:#d3fa73;--p-muted:#c8d5b2;background:radial-gradient(ellipse at 75% 18%,#495441 0%,#252d25 36%,#111711 84%)}
+.poster-rajarha{--p-accent:#f2d784;--p-muted:#e5c99c;background:radial-gradient(ellipse at 76% 32%,#674b30,#30231d 57%,#1e1513)}
+.poster-decoration{position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(120deg,#ffffff07 0 24%,transparent 24.1% 100%),repeating-linear-gradient(125deg,transparent 0 38%,#ffffff0b 38.1% 38.3%,transparent 38.5% 100%)}
+.poster-decoration:after{content:'';position:absolute;inset:12px;border:1px solid #ffffff14;border-radius:6px}
+.poster-copy{position:absolute;left:6%;top:50%;transform:translateY(-50%);width:38%;z-index:3;display:flex;flex-direction:column;align-items:flex-start;gap:2.3cqw}
+.poster-brand{font-size:clamp(10px,2.05cqw,28px);letter-spacing:.12em;font-weight:800;color:var(--p-accent);line-height:1.2}
+.poster-title{font-weight:760;font-size:clamp(16px,4.4cqw,59px);line-height:1.06;letter-spacing:-.052em;color:#fff;text-shadow:0 2px 7px #0005}
+.poster-type{font-size:clamp(8px,1.2cqw,16px);line-height:1.4;letter-spacing:.07em;font-weight:700;color:var(--p-muted)}
+.poster-devices{position:absolute;inset:0;z-index:1;display:block;pointer-events:none}
+.poster-phone{display:block;position:absolute;width:20.5%;aspect-ratio:288/630;background-image:var(--screen);background-repeat:no-repeat;background-size:710% 100%;background-position:var(--offset) center;border-radius:11% / 5.1%;border:2px solid #63695f;outline:2px solid #151714;background-color:#121212;box-shadow:0 1.1cqw 2.8cqw #000a,inset 0 0 1px 1px #ffffff13;transform:rotate(25deg);overflow:hidden}
+.poster-phone:after{content:'';inset:0;position:absolute;pointer-events:none;box-shadow:inset 0 0 0 1px #ffffff16;border-radius:inherit}
+.phone-0{left:44%;top:14%;z-index:3}
+.phone-1{left:65%;top:-33%;z-index:2;transform:rotate(25deg)}
+.phone-2{left:80%;top:21%;z-index:2;transform:rotate(25deg)}
+.phone-3{left:66%;top:69%;z-index:1;transform:rotate(25deg)}
+.poster-rajarha .poster-phone{aspect-ratio:309/694;background-size:663% 100%;border-color:#a38955;outline-color:#1b1711;transform:rotate(21deg)}
+.poster-rajarha .phone-0{left:46%;top:9%}.poster-rajarha .phone-1{left:66%;top:-37%}.poster-rajarha .phone-2{left:81%;top:21%}.poster-rajarha .phone-3{left:66%;top:66%}
+.poster-laptop{position:absolute;width:61%;left:38%;top:20%;transform:perspective(900px) rotateY(-14deg) rotateZ(-8deg);z-index:3;filter:drop-shadow(0 2cqw 3cqw #0009)}
+.laptop-display{display:block;margin-inline:3%;background:#181918;border:1px solid #777b75;border-radius:2.6cqw 2.6cqw .8cqw .8cqw;padding:1.05cqw;overflow:hidden;box-shadow:inset 0 0 0 2px #111}
+.laptop-display img{display:block;width:100%;height:auto;border-radius:.8cqw}
+.laptop-base{display:block;height:1.9cqw;border-radius:.4cqw .4cqw 4cqw 4cqw;background:linear-gradient(#b9bcb5 0%,#6e736d 20%,#404440 70%,#292b29);border:1px solid #787c77}
+.poster-web-preview{position:absolute;width:36%;left:77%;top:-18%;transform:rotate(12deg);z-index:1;border:1px solid #666b65;box-shadow:0 1cqw 3cqw #000a;border-radius:1cqw;overflow:hidden}
+.poster-web-preview img{display:block;width:100%;height:auto}
+.project-list .project-visual{padding:0;background:transparent;align-items:stretch}
+.project-list .project-visual .image-button{display:flex;align-items:stretch;border-radius:0}
+.project-list .project-poster{border-radius:0;min-height:100%;aspect-ratio:16/9}
+.project-list .project-poster img{filter:none;max-height:none}
+.project-list .image-button:hover .project-poster img{transform:none}
+.project-list .image-button:hover .project-poster .poster-devices{filter:brightness(1.06)}
+.project-list .image-hint{z-index:5}
+.case-hero{display:flex;flex-direction:column;align-items:stretch;gap:36px}
+.case-cover{order:-1;display:block;padding:0;border:0;border-radius:13px;overflow:hidden;background:none;min-height:0}
+.case-cover .project-poster{aspect-ratio:2/1;border:1px solid #ffffff1a;border-radius:13px}
+.case-intro{display:grid;grid-template-columns:1fr 1fr;gap:8px 44px;align-items:start}
+.case-intro .eyebrow{grid-column:1/-1;margin-bottom:7px}
+.case-intro h1{grid-column:1/-1;font-size:clamp(40px,5vw,76px);margin:0}
+.case-intro h2{grid-column:1;grid-row:3;margin:0;align-self:center}
+.case-intro>p:not(.eyebrow){grid-column:2;grid-row:3;margin:0}
+.case-intro .case-facts{grid-column:1/-1;margin:12px 0;gap:30px}
+.case-intro>.primary{grid-column:1;justify-self:start}
+.case-editorial{max-width:900px;margin-bottom:30px}
+.case-editorial p{line-height:1.8;font-size:17px;margin-bottom:15px}
+.need-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.need-grid article{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--border);padding:23px;border-radius:9px;gap:10px}
+.need-grid article h3{font-size:19px;margin-bottom:0}
+.need-grid article>p{margin-bottom:0;flex:1}
+.need-grid article>div{border-top:1px solid var(--border);padding-top:13px}
+.need-grid article strong{color:var(--lime);font-size:14px}
+.need-grid article div p{margin:7px 0 0}
+.screen-walk{border-left:1px solid #536644;padding-left:25px;display:grid;gap:14px;margin-left:7px}
+.screen-walk article{position:relative;padding:23px 26px;background:var(--surface);border:1px solid var(--border);border-radius:9px}
+.screen-walk article:before{content:'';width:9px;height:9px;background:var(--lime);position:absolute;left:-30px;top:28px;border-radius:50%;box-shadow:0 0 0 4px var(--bg)}
+.screen-walk article h3{font-size:21px}
+.screen-walk article p{margin-bottom:0;line-height:1.75}
+.case-decisions article{padding:22px;background:var(--surface);border:1px solid var(--border);border-radius:8px}
+.case-decisions article h3{font-size:19px}
+@media(max-width:900px){.project-list .project-poster{aspect-ratio:4/3}.poster-copy{width:39%}.poster-title{font-size:5cqw}.need-grid{grid-template-columns:1fr}.case-cover .project-poster{aspect-ratio:16/9}}
+@media(max-width:640px){.case-cover .project-poster,.project-list .project-poster{aspect-ratio:4/3;min-height:0}.project-list .project-visual{min-height:0}.poster-copy{left:6%;top:46%;width:40%;gap:3cqw}.poster-title{font-size:5.6cqw}.poster-brand{font-size:2.6cqw}.poster-type{font-size:1.8cqw}.poster-phone{width:24%}.phone-0{left:44%;top:22%}.phone-1{left:67%;top:-20%}.phone-2{left:80%;top:24%}.phone-3{left:61%;top:75%}.poster-rajarha .phone-0{left:45%;top:19%}.poster-rajarha .phone-1{left:68%;top:-30%}.poster-rajarha .phone-2{left:82%;top:22%}.poster-laptop{width:65%;left:36%;top:29%}.poster-web-preview{width:45%;left:77%;top:-4%}.case-hero{gap:25px}.case-intro{display:block}.case-intro h1{margin:10px 0 12px}.case-intro h2{margin-bottom:12px}.case-intro .case-facts{margin:20px 0}.case-editorial p{font-size:16px}.screen-walk{padding-left:18px}.screen-walk article{padding:17px}.screen-walk article:before{left:-23px}}
+/* Keep the laptop's base visible at wide aspect ratios. */
+@media(min-width:901px){.case-cover .poster-laptop{width:54%;left:42%;top:8%}.case-cover .poster-fitness-hub .phone-0{width:19.2%;top:9%}}
+.poster-rajarha .phone-0{--offset:26.4%!important}.poster-rajarha .phone-1{--offset:50.9%!important}.poster-rajarha .phone-3{--offset:75.6%!important}
